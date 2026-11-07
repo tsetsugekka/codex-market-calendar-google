@@ -10,7 +10,7 @@
 
 每项 Skill 单独下载时也须完整。公共双读契约、运行能力及发布隐私规则以 `shared/references/` 为底稿，由 `python3 sync_skill_references.py` 同步到十项 Skill 的 `references/`；修改底稿后先同步，再运行 `python3 sync_skill_references.py --check`。各 Skill 的必读文件链接只指向自身目录，不能依赖相邻 Skill。跨 Skill 的可选调用仍要求对应 Skill 已安装且可用；实际私人索引和正文不在同步范围。
 
-输出放仓库外：`python3 build_plugin.py /tmp/daytrading-monster-0.2.0.zip`。验证：`python3 -m unittest discover -s tests`。
+输出放仓库外：`python3 build_plugin.py /tmp/daytrading-monster-0.2.1.zip`。验证：`python3 -m unittest discover -s tests`。
 
 Private Reference 位于仓库外，不能打包；只有公共读取规则进入包。发布前检查实际 ZIP 的文件列表、内容和相对链接。外部 SDK、账户权限和联网能力由宿主提供，完整脚本随包不代表所有宿主均可执行。
 

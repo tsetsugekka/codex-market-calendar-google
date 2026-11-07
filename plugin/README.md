@@ -28,7 +28,7 @@
 ## 构建
 
 ```sh
-python3 build_plugin.py /tmp/daytrading-monster-0.2.0.zip
+python3 build_plugin.py /tmp/daytrading-monster-0.2.1.zip
 python3 -m unittest discover -s tests
 ```
 
