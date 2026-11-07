@@ -30,6 +30,7 @@
       "Read"
     ],
     "websiteURL": "https://daytrading.monster/",
+    "supportURL": "https://github.com/tsetsugekka/codex-market-skills/issues",
     "defaultPrompt": [
       "分析这只股票今天为什么异动，并区分确认催化、市场情绪和背景噪音。",
       "現在の市場の寄り付き前の戦略または大引け後の振り返りをまとめ、重要な確認ポイントとリスクを示してください。",
