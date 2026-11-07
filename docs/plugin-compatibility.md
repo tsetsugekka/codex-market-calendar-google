@@ -10,4 +10,4 @@ Runtime capability depends on available tools, dependencies, network and user au
 
 ## Publication boundary
 
-0.2.1 removes the retired DTM US analyst-rating feed from the US stock move workflow. Other analyst-news sources and US analysis capabilities remain available. The last verified public plugin release is 0.2.0 (published on 2026-10-16); the 0.2.1 source and package do not update that release until the platform approves and publishes the new version. Current submission receipts are maintained outside public artifacts.
+0.2.1 removes the retired DTM US analyst-rating feed from the US stock move workflow. Other analyst-news sources and US analysis capabilities remain available. OpenAI Platform lists 0.2.1 as the public plugin release as of 2026-11-08. Current submission receipts are maintained outside public artifacts.
